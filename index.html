@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4ecd9">
+<meta name="description" content="A field companion for a Jura & Arbois wine trip — region overview, eight producer profiles, and questions for the vignerons.">
+<meta property="og:title" content="Arbois · Carnet de Voyage">
+<meta property="og:description" content="Eight Jura producers, sourced field notes, vin jaune & ouillé, marnes du Lias.">
+<meta property="og:type" content="article">
+<title>Arbois · Carnet de Voyage · 7 mai 2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#f3ead4;
+    --paper-deep:#ead9b6;
+    --paper-edge:#dec99c;
+    --ink:#231a13;
+    --ink-soft:#5a4938;
+    --ink-mute:#8b7a63;
+    --rule:#c9b58a;
+    --wine:#5a1c20;
+    --ochre:#b07d24;
+    --ochre-bright:#caa052;
+    --marl:#7d8a76;
+    --warn:#a14b1f;
+    --max:62rem;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"EB Garamond",Georgia,serif;
+    font-size:1.0625rem;
+    line-height:1.62;
+    color:var(--ink);
+    background:var(--paper);
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(176,125,36,.07), transparent 55%),
+      radial-gradient(ellipse at 100% 100%, rgba(90,28,32,.06), transparent 60%);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+  /* paper grain */
+  body::before{
+    content:"";
+    position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.13 0 0 0 0 0.10 0 0 0 0 0.07 0 0 0 0.55 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.45'/></svg>");
+    opacity:.18;mix-blend-mode:multiply;
+  }
+  /* deckle bottom edge */
+  body::after{
+    content:"";position:fixed;left:0;right:0;bottom:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--rule),transparent);
+    opacity:.6;z-index:1;pointer-events:none;
+  }
+
+  main{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:1.25rem 1.25rem 7rem}
+
+  /* typography */
+  h1,h2,h3,h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;color:var(--ink);letter-spacing:.005em}
+  h1{font-style:italic;font-weight:500;font-size:clamp(2.6rem,9vw,4.6rem);line-height:.95;margin:0 0 .4rem;letter-spacing:-.012em}
+  h2{font-size:clamp(1.55rem,4.4vw,2.1rem);line-height:1.12;margin:2.6rem 0 .9rem;font-weight:500;font-style:italic;color:var(--wine)}
+  h3{font-size:clamp(1.18rem,3.2vw,1.4rem);margin:1.7rem 0 .55rem;line-height:1.2;font-weight:500;color:var(--ink)}
+  h4{font-size:1rem;margin:1rem 0 .35rem;font-weight:600;color:var(--ink-soft);letter-spacing:.01em}
+  p{margin:.75rem 0}
+  a{color:var(--wine);text-decoration:none;border-bottom:1px solid rgba(90,28,32,.32);transition:color .15s,border-color .15s,background .2s;padding-bottom:.02em}
+  a:hover,a:focus{color:var(--ochre);border-bottom-color:var(--ochre);background:rgba(202,160,82,.12)}
+  strong{font-weight:600;color:var(--ink)}
+  em{font-style:italic}
+  ul{padding-left:1.1em;margin:.6rem 0}
+  li{margin:.3rem 0}
+  hr{border:0;text-align:center;margin:2.6rem 0;color:var(--ochre);font-size:1.4rem;line-height:1}
+  hr::after{content:"❦"}
+
+  /* small-caps utility */
+  .sc{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute)}
+  .label{font-family:"Cormorant Garamond",serif;font-weight:600;font-style:italic;font-size:.92rem;color:var(--ochre);letter-spacing:.02em}
+
+  /* hero */
+  .hero{padding:3rem 0 1rem;text-align:left;border-bottom:1px solid var(--rule);position:relative}
+  .hero .eyebrow{display:flex;align-items:center;gap:.7rem;margin-bottom:1.1rem}
+  .hero .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--ochre);display:inline-block}
+  .hero .ornament{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--ochre);font-size:1.4rem;letter-spacing:.04em;margin:.4rem 0 1.2rem}
+  .hero .lede{font-size:1.18rem;line-height:1.55;color:var(--ink-soft);max-width:42ch;font-style:italic;margin-top:1rem}
+  .hero .meta{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;color:var(--ink-mute)}
+  .hero .meta .pin{display:inline-block;padding:.18rem .55rem;border:1px solid var(--rule);border-radius:999px;color:var(--ink-soft);background:rgba(255,255,255,.18)}
+  .pasteur{margin-top:1.4rem;padding:.65rem 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-style:italic;color:var(--ink-soft);font-size:.98rem}
+
+  /* drop cap */
+  .dropcap::first-letter{
+    float:left;font-family:"Cormorant Garamond",serif;font-style:italic;
+    font-size:4.6em;line-height:.82;padding:.06em .12em 0 0;color:var(--ochre);
+  }
+
+  /* TOC */
+  .toc{margin:2rem 0 1rem;padding:1rem 1.1rem;border:1px solid var(--rule);background:rgba(255,255,255,.18);border-radius:2px;position:relative}
+  .toc h4{margin:0 0 .5rem;color:var(--wine);font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;font-size:1.05rem}
+  .toc ol{counter-reset:roman;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr;gap:.18rem}
+  .toc ol li{counter-increment:roman;margin:0;display:flex;align-items:baseline;gap:.6rem}
+  .toc ol li::before{content:counter(roman,upper-roman);font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--ochre);min-width:2.6em;letter-spacing:.05em}
+  .toc ol li a{border-bottom:none;color:var(--ink)}
+  .toc ol li a:hover{color:var(--wine)}
+  .toc ol li .loc{color:var(--ink-mute);font-size:.88rem;font-style:italic;margin-left:.4em}
+  @media(min-width:42rem){
+    .toc ol{grid-template-columns:1fr 1fr;gap:.25rem 1.4rem}
+  }
+
+  /* tables */
+  .table-wrap{overflow-x:auto;margin:1rem 0;border:1px solid var(--rule);border-radius:2px;background:rgba(255,255,255,.15)}
+  table{border-collapse:collapse;width:100%;font-size:.95rem}
+  th,td{padding:.55rem .7rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+  th{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;color:var(--wine);background:rgba(176,125,36,.07);white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+
+  /* term lists in region */
+  .terms{margin:.6rem 0 1.1rem;padding:0;list-style:none}
+  .terms li{padding:.5rem 0;border-bottom:1px dotted var(--rule)}
+  .terms li:last-child{border-bottom:none}
+  .terms .t{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:var(--wine);margin-right:.4em}
+
+  /* warning */
+  .warn{display:inline-flex;align-items:baseline;gap:.35rem;padding:.05rem .45rem;background:rgba(161,75,31,.1);color:var(--warn);border:1px dashed rgba(161,75,31,.4);border-radius:2px;font-size:.92em;font-style:italic}
+  .warn::before{content:"※";font-size:.9em;color:var(--warn)}
+
+  /* producer card */
+  .producers{margin-top:1.5rem;display:grid;gap:1.4rem}
+  .producer{
+    position:relative;
+    background:linear-gradient(180deg,rgba(255,253,247,.55),rgba(255,253,247,.25));
+    border:1px solid var(--rule);
+    border-radius:3px;
+    padding:1.5rem 1.2rem 1.3rem;
+    box-shadow:0 1px 0 rgba(120,90,40,.06), 0 0 0 1px rgba(255,253,247,.4) inset;
+    scroll-margin-top:.5rem;
+  }
+  .producer .num{
+    position:absolute;top:-.05em;right:.9rem;
+    font-family:"Cormorant Garamond",serif;font-style:italic;
+    color:var(--ochre);font-size:3.4rem;line-height:1;
+    opacity:.78;letter-spacing:-.02em;pointer-events:none
+  }
+  .producer h3{margin:0;font-style:italic;font-size:1.55rem;line-height:1.1;color:var(--ink);max-width:84%}
+  .producer .place{margin:.25rem 0 1rem;color:var(--ink-mute);font-size:.9rem;letter-spacing:.13em;text-transform:uppercase;font-family:"JetBrains Mono",monospace;font-weight:500}
+  .producer .lead{font-style:italic;color:var(--ink-soft);margin:.6rem 0 1rem;font-size:1.02rem}
+  .fields{margin:.4rem 0 0;padding:0;list-style:none}
+  .fields > li{padding:.55rem 0;border-top:1px dotted var(--rule);display:flex;flex-direction:column;gap:.18rem}
+  .fields > li:first-child{border-top:1px solid var(--rule)}
+  .fields .lbl{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:var(--ochre);font-size:.95rem;letter-spacing:.02em}
+  @media(min-width:36rem){
+    .fields > li{flex-direction:row;gap:1.2rem}
+    .fields .lbl{flex:0 0 9.5rem;padding-top:.05rem}
+    .fields .val{flex:1;min-width:0}
+  }
+  .producer .src{margin:1rem 0 0;padding-top:.7rem;border-top:1px solid var(--rule);font-size:.92rem;color:var(--ink-mute);line-height:1.55}
+  .producer .src .label{display:block;margin-bottom:.25rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-mute);font-family:"JetBrains Mono",monospace;font-style:normal;font-weight:500}
+  .producer .src a{color:var(--ink-soft);border-bottom-color:rgba(90,73,56,.25)}
+  .producer .src a:hover{color:var(--wine)}
+
+  /* note (highlighted callout) */
+  .note{margin:.8rem 0;padding:.7rem .9rem;background:rgba(176,125,36,.08);border-left:3px solid var(--ochre);font-style:italic;color:var(--ink-soft);font-size:.97rem}
+
+  /* questions */
+  .qs{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.9rem}
+  .qs li{padding:.85rem 1rem;background:rgba(255,253,247,.4);border:1px solid var(--rule);border-radius:2px}
+  .qs li .who{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--wine);font-size:1.02rem;margin-bottom:.2rem}
+  .qs li q{quotes:'« ' ' »';font-style:italic;color:var(--ink-soft)}
+  .qs li q:before{content:open-quote}.qs li q:after{content:close-quote}
+
+  /* unverified */
+  .unv{padding:1rem 1.1rem;background:rgba(161,75,31,.06);border:1px dashed rgba(161,75,31,.4);border-radius:2px;margin:1rem 0}
+  .unv ul{margin:.4rem 0 0}
+
+  /* sources index */
+  .src-index{margin:1rem 0}
+  .src-index dt{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:var(--wine);margin-top:1rem;font-size:1.05rem}
+  .src-index dd{margin:.2rem 0 .2rem 0;font-size:.95rem;color:var(--ink-soft);line-height:1.6}
+  .src-index dd a{color:var(--ink-soft);border-bottom-color:rgba(90,73,56,.25)}
+  .src-index dd a:hover{color:var(--wine)}
+
+  /* footer */
+  footer{margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--rule);color:var(--ink-mute);font-size:.92rem;font-style:italic;text-align:center}
+  footer p{margin:.3rem 0}
+
+  /* fixed producer strip */
+  .strip{
+    position:fixed;left:0;right:0;bottom:0;z-index:30;
+    background:linear-gradient(180deg,rgba(243,234,212,0),rgba(243,234,212,.95) 35%,rgba(234,217,182,.97));
+    backdrop-filter:saturate(120%) blur(8px);
+    -webkit-backdrop-filter:saturate(120%) blur(8px);
+    border-top:1px solid var(--rule);
+    padding:.45rem .35rem .55rem;
+    padding-bottom:calc(.55rem + env(safe-area-inset-bottom));
+  }
+  .strip-inner{display:flex;gap:.35rem;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:.1rem .25rem}
+  .strip-inner::-webkit-scrollbar{display:none}
+  .strip a{
+    flex:0 0 auto;display:inline-flex;align-items:baseline;gap:.4rem;
+    padding:.42rem .7rem;border:1px solid var(--rule);
+    border-radius:999px;background:rgba(255,253,247,.55);
+    font-size:.86rem;color:var(--ink-soft);
+    font-family:"EB Garamond",serif;border-bottom:1px solid var(--rule);
+    white-space:nowrap;transition:all .18s ease;text-decoration:none
+  }
+  .strip a .r{font-family:"JetBrains Mono",monospace;font-size:.65rem;color:var(--ochre);letter-spacing:.05em}
+  .strip a:hover{color:var(--wine);border-color:var(--ochre);background:rgba(255,253,247,.85)}
+  .strip a.active{color:var(--paper);background:var(--wine);border-color:var(--wine)}
+  .strip a.active .r{color:var(--ochre-bright)}
+
+  /* skip link */
+  .skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+  .skip:focus{position:fixed;left:1rem;top:1rem;width:auto;height:auto;background:var(--wine);color:var(--paper);padding:.6rem .9rem;z-index:99}
+
+  /* entry animations — restrained, single staggered reveal */
+  @media (prefers-reduced-motion: no-preference){
+    .hero > *{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+    .hero .eyebrow{animation-delay:.05s}
+    .hero h1{animation-delay:.18s}
+    .hero .ornament{animation-delay:.32s}
+    .hero .lede{animation-delay:.46s}
+    .hero .meta{animation-delay:.6s}
+    .hero .pasteur{animation-delay:.72s}
+    @keyframes rise{from{opacity:0;transform:translateY(.6rem)}to{opacity:1;transform:none}}
+  }
+
+  /* tablet+ refinements */
+  @media(min-width:48rem){
+    main{padding:2rem 2rem 7rem}
+    .hero{padding:5rem 0 1.5rem}
+    .producer{padding:2rem 2rem 1.6rem}
+    .producer .num{font-size:5rem;right:1.6rem;top:.6rem}
+  }
+  @media(min-width:62rem){
+    main{padding:3rem 0 8rem}
+  }
+</style>
+</head>
+<body>
+
+<a href="#region" class="skip">Skip to content</a>
+
+<main id="top">
+
+  <header class="hero">
+    <div class="eyebrow">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="sc">Carnet de Voyage · VII Mai MMXXVI</span>
+    </div>
+    <h1>Arbois<br><span style="font-style:normal;color:var(--ochre);font-size:.62em;letter-spacing:.04em">&amp; le Jura</span></h1>
+    <div class="ornament">— vin jaune · ouillé · marnes du Lias —</div>
+    <p class="lede">A field companion for eight visits across Arbois, Poligny, Mantry, Passenans, Montigny-lès-Arsures and Les Planches-près-Arbois. Built from sourced facts; every claim links back to its source. <span class="warn">items I could not verify are flagged like this</span>.</p>
+    <div class="meta">
+      <span class="pin sc">8 producers</span>
+      <span class="pin sc">5 grapes</span>
+      <span class="pin sc">7 AOCs</span>
+      <span class="pin sc">~ 2 000 ha</span>
+    </div>
+    <div class="pasteur">« Le vin est la plus saine et la plus hygiénique des boissons. » — Louis Pasteur, born and raised in Arbois.</div>
+  </header>
+
+  <!-- =========================================================
+       REGION
+       ========================================================= -->
+  <section id="region" aria-labelledby="region-h">
+    <h2 id="region-h">I. The Jura, in brief</h2>
+
+    <p class="dropcap">The Jura runs roughly 80 km north–south along the western slopes of the Jura mountains — the <em>Revermont</em> — between Salins-les-Bains and St-Amour, sitting opposite Burgundy's Côte d'Or across the Bresse plain. About <strong>2 000 ha</strong> of vines today, on a patchwork of marls and limestones, producing wines unlike anywhere else in France (<a href="https://en.wikipedia.org/wiki/Jura_wine">Wikipedia</a>, <a href="https://www.decanter.com/wine/wine-regions/jura/">Decanter</a>).</p>
+
+    <p><strong>Arbois</strong> is the historic capital. The Arbois AOC was decreed on <strong>15 May 1936</strong> — the <strong>first AOC in France</strong> (<a href="https://www.jura-vins.com/">CIVJ</a>, <a href="https://chateaudeverreux.com/en/our-domain/">Château de Verreux</a>). Louis Pasteur grew up here and ran his foundational fermentation studies on wines from his family's vineyard.</p>
+
+    <h3>The seven AOCs</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>AOC</th><th>Type</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Arbois</strong> <span class="sc">incl. Pupillin</span></td><td>Geographic</td><td>The largest and most famous; reds, whites, <em>vin jaune</em>, <em>vin de paille</em></td></tr>
+        <tr><td><strong>Côtes du Jura</strong></td><td>Geographic</td><td>Region-wide; covers Mantry, Passenans &amp; villages outside the named AOCs</td></tr>
+        <tr><td><strong>L'Étoile</strong></td><td>Geographic</td><td>Tiny; whites only (Chardonnay, Savagnin, Poulsard vinified white) + <em>vin jaune</em>, <em>vin de paille</em></td></tr>
+        <tr><td><strong>Château-Chalon</strong></td><td>Geographic</td><td><strong>Vin jaune only</strong> — Savagnin, sous voile; declassified in poor vintages</td></tr>
+        <tr><td><strong>Crémant du Jura</strong></td><td>Product</td><td>Traditional-method sparkling, mostly Chardonnay</td></tr>
+        <tr><td><strong>Macvin du Jura</strong></td><td>Product</td><td>Mistelle: unfermented must fortified with Marc du Jura</td></tr>
+        <tr><td><strong>Marc du Jura</strong></td><td>Product</td><td>Pomace brandy</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Five grapes</h3>
+    <ul class="terms">
+      <li><span class="t">Chardonnay</span> — the workhorse, ~<strong>43%</strong> of plantings. Locally <em>Melon d'Arbois</em>, <em>Melon à queue rouge</em>, sometimes (confusingly) <em>Gamay blanc</em>. Used ouillé, sous voile, in Crémant, and for blending in Vin de Paille.</li>
+      <li><span class="t">Savagnin</span> — about <strong>23%</strong>. The grape of <em>vin jaune</em>; also ouillé and in blends. Late-ripening, thick-skinned, salty. Locally <em>Naturé</em>, related to Traminer.</li>
+      <li><span class="t">Poulsard</span> — pale, delicate red, often translucent and low-tannin. Called <em>Ploussard</em> in Pupillin.</li>
+      <li><span class="t">Trousseau</span> — deeper-coloured, more structured red. Likes warmer, sandier or gravelly soils.</li>
+      <li><span class="t">Pinot Noir</span> — used in reds and Crémant.</li>
+    </ul>
+    <p class="note">Historic minor varieties — <em>Béclan, Enfariné, Argant, Gueuche, Mézy, Petit Béclan</em> — once filled Jura vineyards but mostly disappeared after phylloxera. A few producers are reviving them experimentally <span class="warn">unverified for any producer on this trip</span> — worth asking.</p>
+
+    <h3>Soils</h3>
+    <p>The Revermont escarpment exposes a layered cross-section, which is why Jura terroirs vary so much in such a small area (<a href="https://www.domainepierrerichard.com/en/jura-wines/the-soil">Domaine Pierre Richard</a>, <a href="https://en.wikipedia.org/wiki/Jura_wine">Wikipedia</a>):</p>
+    <ul class="terms">
+      <li><span class="t">Trias marnes irisées</span> — multicoloured (red/violet/grey) marls, the deepest and oldest layer; common in the south.</li>
+      <li><span class="t">Lias blue &amp; grey marls</span> — heavy clay-rich marls, classic for Trousseau on lighter sandier outcrops, Savagnin on heavier marls; the heart of the vineyard.</li>
+      <li><span class="t">Bajocien limestones</span> (Middle Jurassic) — harder limestones on upper slopes around Arbois and Pupillin; favoured for Chardonnay.</li>
+      <li><span class="t">Dolomitic limestones around Passenans</span> — magnesium-rich, slightly saline; gives <em>Les Dolomies</em> its name (<a href="https://www.vinetrail.co.uk/growers/les-dolomies">Vine Trail</a>).</li>
+    </ul>
+    <p>Slopes generally face west; altitudes 250–400 m.</p>
+
+    <h3>Wine styles — the Jura's personality</h3>
+    <p>The Jura's defining decision is in the cellar: <strong>whether or not to top up the barrel</strong> — <em>l'ouillage</em>. That single choice produces two completely different families of wine.</p>
+    <ul class="terms">
+      <li><span class="t">Ouillé</span> — barrels topped up regularly. Fresh, Burgundy-adjacent whites from Chardonnay or Savagnin. Dominant style for the new wave.</li>
+      <li><span class="t">Sous voile / typé</span> — barrels deliberately not topped up. A film of yeast (the <em>voile</em>, similar to Sherry's <em>flor</em>) develops, protecting the wine while it concentrates and develops <em>goût de jaune</em> — walnut, curry, fenugreek, dried fruit (<a href="https://www.decanter.com/wine/wine-regions/jura/">Decanter</a>).</li>
+      <li><span class="t">Vin Jaune</span> — the apex sous-voile wine. <strong>Savagnin only</strong>, sous voile <strong>≥ 6 years 3 months</strong>, bottled in the squat <strong>62 cl <em>clavelin</em></strong> (the volume that remains from a litre after evaporation). Made only in <strong>Arbois, Côtes du Jura, L'Étoile, Château-Chalon</strong>.</li>
+      <li><span class="t">Vin de Paille</span> — sweet wine by <em>passerillage</em>: grapes (Chardonnay + Savagnin + Poulsard or Trousseau) dried 6 weeks–3 months on straw mats or wooden racks, pressed, slow-fermented, ~3 years in cask.</li>
+      <li><span class="t">Macvin du Jura</span> — <em>mistelle</em>: unfermented or barely-fermented must fortified with Marc du Jura to ~16–22%.</li>
+      <li><span class="t">Crémant du Jura</span> — traditional-method sparkling, Chardonnay-dominant, often blended with Pinot Noir or Poulsard.</li>
+      <li><span class="t">Marc du Jura</span> — pomace brandy; the spirit base for Macvin.</li>
+    </ul>
+
+    <h3>Specialities &amp; food pairings</h3>
+    <ul class="terms">
+      <li><span class="t">Vin Jaune + Comté + morilles</span> — the regional trinity.</li>
+      <li><span class="t">Coq au vin jaune</span> — the canonical regional dish.</li>
+      <li><span class="t">Cancoillotte</span> — a runny, melted local cheese.</li>
+      <li><span class="t">Trout, freshwater fish</span> — typical with ouillé Chardonnay.</li>
+      <li><span class="t">Vin de Paille</span> — foie gras, blue cheeses, fruit-based desserts.</li>
+    </ul>
+
+    <h3>Certifications you'll see on the labels</h3>
+    <ul class="terms">
+      <li><span class="t">AB / Ecocert</span> — organic.</li>
+      <li><span class="t">Demeter</span> — biodynamic (organic + biodynamic preparations + lunar calendar).</li>
+      <li><span class="t">Biodyvin</span> — alternative biodynamic certification.</li>
+      <li><span class="t">Vin Méthode Nature</span> — a <strong>private association</strong> label (not an AOC) for "natural" wines: hand-harvest from organic/biodynamic vineyards, native yeasts, no inputs except optionally a tiny dose of SO₂ at bottling.</li>
+      <li><span class="t">"S0" / zero-zero</span> — informal shorthand for no added sulphur at any stage.</li>
+    </ul>
+    <p>Nearly all the estates here are organic or biodynamic; several are zero-zero (e.g. Domaine Villet — <a href="https://chambersstwines.com/blogs/articles/new-arrivals-from-domaine-villet-in-arbois">Chambers Street Wines</a>).</p>
+  </section>
+
+  <hr>
+
+  <!-- =========================================================
+       PRODUCERS
+       ========================================================= -->
+  <section id="producers-section" aria-labelledby="prods-h">
+    <h2 id="prods-h">II. Eight domaines</h2>
+
+    <nav class="toc" aria-label="Producer table of contents">
+      <h4>The day, in order of preference</h4>
+      <ol>
+        <li><a href="#dolomies">Les Dolomies</a><span class="loc">— Passenans</span></li>
+        <li><a href="#verreux">Château de Verreux</a><span class="loc">— Arbois</span></li>
+        <li><a href="#lulu">Lulu Vigneron</a><span class="loc">— Poligny</span></li>
+        <li><a href="#robles">Antoine Robles</a><span class="loc">— Mantry</span></li>
+        <li><a href="#villet">Domaine Villet</a><span class="loc">— Arbois</span></li>
+        <li><a href="#chatillon">Philippe Chatillon</a><span class="loc">— Poligny</span></li>
+        <li><a href="#fumey">Fumey-Chatelain</a><span class="loc">— Montigny-lès-Arsures</span></li>
+        <li><a href="#antolia">Casa Antolià / Les Valseuses</a><span class="loc">— Les Planches</span></li>
+      </ol>
+    </nav>
+
+    <div class="producers">
+
+      <!-- ================ I — LES DOLOMIES ================ -->
+      <article class="producer" id="dolomies">
+        <span class="num" aria-hidden="true">I</span>
+        <h3>Les Dolomies</h3>
+        <p class="place">Passenans · Côtes du Jura</p>
+        <p class="lead">Céline &amp; Steve Gormally — biodynamic + permaculture, salty wines from dolomitic limestone.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Céline Gormally</strong> (founder, 2008) and her husband <strong>Steve Gormally</strong>, full-time since 2016. Two children; the family lives above the cellar.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val"><strong>5.5 ha across 10 plots in 5 villages</strong>; vine ages 50–80 years. The estate name references Passenans' magnesium-rich, slightly saline <strong>dolomitic limestone</strong> — widely credited as the source of the wines' famous saline finish.</span></li>
+          <li><span class="lbl">Cépages</span><span class="val">All five Jura grapes — Savagnin, Chardonnay, Pinot Noir, Poulsard, Trousseau.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Côtes du Jura AOC</strong> and <strong>Château-Chalon AOC</strong> (vin jaune). Certified <strong>organic</strong>; worked <strong>biodynamic + permaculture</strong> from inception.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Minimal-intervention winemaking, native yeasts, very low or no added sulphur. Cuvées include <em>La Cabane</em>, <em>Premice</em>, <em>Les Grandvaux</em>.</span></li>
+          <li><span class="lbl">Background</span><span class="val">Before Les Dolomies, Céline trained at Domaine Labet, Domaine Badoz, and Domaine St-Pierre.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://www.les-dolomies.com/">les-dolomies.com</a> · <a href="https://www.vinetrail.co.uk/growers/les-dolomies">Vine Trail</a> · <a href="https://www.selectionmassale.com/celine-et-steve-gormally.html">Sélection Massale</a> · <a href="https://www.littlewine.io/winemaker-magazine/les-dolomies">LittleWine</a> · <a href="https://www.winenatur.com/les-dolomies">Wine Natur</a>
+        </div>
+      </article>
+
+      <!-- ================ II — CHÂTEAU DE VERREUX ================ -->
+      <article class="producer" id="verreux">
+        <span class="num" aria-hidden="true">II</span>
+        <h3>Château de Verreux</h3>
+        <p class="place">Arbois · 2 rue de Verreux</p>
+        <p class="lead">A new estate (2022) on the historic site of Joseph Girard, the man behind France's first AOC.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Alain Greset</strong> — president, appointed 17 December 2024 (replacing Vincent Richard). <span class="warn">Head winemaker / chef de cave: not on a public source — ask on site.</span></span></li>
+          <li><span class="lbl">Lieu</span><span class="val"><strong>2 rue de Verreux, Arbois</strong> — the château belonged to <strong>Joseph Girard</strong> (1881–1957), who pushed through the first French AOC in 1936. The wine estate "Château de Verreux" was created in <strong>2022</strong>.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val"><strong>9 ha</strong> "on the finest terroirs of Arbois". <span class="warn">Plot-level lieux-dits / soils not specified online — ask which parcels.</span></span></li>
+          <li><span class="lbl">Cépages</span><span class="val">Chardonnay, Pinot Noir, Poulsard, Trousseau, Savagnin.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Arbois AOC</strong>. Certified <strong>Demeter (biodynamic)</strong> and in conversion to <strong>organic</strong>.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Strong heritage angle (Girard / first-AOC story). Notable cuvée <em>Symbiose</em> — Pinot Noir + Poulsard + Trousseau blend.</span></li>
+          <li><span class="lbl">Bonus</span><span class="val">The château itself is undergoing a heritage restoration backed by Fondation du Patrimoine — worth asking about.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://chateaudeverreux.com/en/">chateaudeverreux.com</a> · <a href="https://chateaudeverreux.com/en/our-domain/">Our Domain</a> · <a href="https://chateaudeverreux.com/en/the-wines/">The Wines</a> · <a href="https://chateaudeverreux.com/en/vins/symbiose-en/">Symbiose</a> · <a href="https://www.societe.com/societe/chateau-de-verreux-908507429.html">societe.com</a> · <a href="https://www.fondation-patrimoine.org/les-projets/chateau-verreux-a-arbois/100680">Fondation du Patrimoine</a> · <a href="https://www.hachette-vins.com/guide-vins/producteurs/24180/ch-de-verreux/">Guide Hachette</a>
+        </div>
+      </article>
+
+      <!-- ================ III — LULU VIGNERON ================ -->
+      <article class="producer" id="lulu">
+        <span class="num" aria-hidden="true">III</span>
+        <h3>Lulu Vigneron</h3>
+        <p class="place">Poligny · Arlay · Étoile · Château-Chalon</p>
+        <p class="lead">Bavarian-born ex-architect making non-interventionist wines from old vines.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Ludwig "Lulu" Bindernagel</strong> (Bavarian, formerly an architect in Paris) and partner <strong>Nathalie Eigenschenck</strong>.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val">Original parcel <strong>~2.5 ha at Arlay</strong>, purchased <strong>2000</strong> as <em>Les Chais du Vieux Bourg</em>; first vintage <strong>2002</strong>; estate has since expanded to parcels at Poligny, L'Étoile, and Château-Chalon. <span class="warn">Current total ha not on a primary source — ask.</span></span></li>
+          <li><span class="lbl">Cépages</span><span class="val">All five traditional Jura varieties; Savagnin and Chardonnay are signature whites; produces a Côtes du Jura range plus single-cuvée bottlings.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Côtes du Jura AOC</strong> (and L'Étoile / Château-Chalon for specific cuvées). Certified <strong>organic</strong> and <strong>in conversion to biodynamic</strong>.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Manual everything (no machinery, no insecticides, no synthetic fertilizer). Native-yeast fermentation; non-interventionist cellar work; best clusters only. The cuvée <strong>BB1</strong> (Savagnin) is a signature.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://www.lofiwines.com/producers/lulu-vigneron">Lo-Fi Wines</a> · <a href="https://studiowino.ch/pages/producer/lulu-vigneron-ludwig-bindernagel">Studio Wino</a> · <a href="https://www.shiverick.com/lulu">Shiverick</a> · <a href="https://en.montagnes-du-jura.fr/wine-tasting-in-the-cellars-of-jura/lulu-vigneron">Montagnes du Jura</a> · <a href="https://sf.flatiron-wines.com/products/lulu-vigneron-cotes-du-jura-bb1-2020-750ml">Flatiron SF (BB1)</a>
+        </div>
+      </article>
+
+      <!-- ================ IV — ANTOINE ROBLES ================ -->
+      <article class="producer" id="robles">
+        <span class="num" aria-hidden="true">IV</span>
+        <h3>Antoine Robles</h3>
+        <p class="place">Mantry · Côtes du Jura</p>
+        <p class="lead">Natural-wine producer south of Arbois; "Clos des Vallières" lieu-dit.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Antoine Robles</strong>, vigneron.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val">Lieu-dit <strong>"Clos des Vallières"</strong> is on the labels (Chardonnay, Trousseau, Poulsard). <span class="warn">Total hectarage and full plot/soil breakdown not on a primary source I could find — ask directly.</span></span></li>
+          <li><span class="lbl">Cépages</span><span class="val">At least <strong>Trousseau, Chardonnay, Poulsard, Pinot Noir</strong> based on commercial cuvées.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Côtes du Jura AOC</strong>. Natural-wine producer (listed on Raisin). <span class="warn">Organic / biodynamic certification status unverified — ask.</span></span></li>
+          <li><span class="lbl">Style</span><span class="val">Documented on the Pinot Noir: <em>"50% carbonic maceration without destemming + 50% manual destemming with 8-week infusion, fermentation with autochthonous yeasts."</em> Strongly suggests a non-interventionist cellar.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://cuvee3000.com/en/winery/671">Cuvée 3000 — winery page</a> · <a href="https://cuvee3000.com/en/wine/4502">Cuvée 3000 — Pinot Noir</a> · <a href="https://www.winerl.com/en/home/41986-ClosdesVallieresTrousseauDomaineAntoineRobles2024">Wine RL — Trousseau</a> · <a href="https://www.cellartracker.com/wine.asp?iWine=5535316">CellarTracker — Chardonnay</a> · <a href="https://www.raisin.digital/en/explore/france/jura/natural-winemakers/">Raisin</a>
+        </div>
+      </article>
+
+      <!-- ================ V — DOMAINE VILLET ================ -->
+      <article class="producer" id="villet">
+        <span class="num" aria-hidden="true">V</span>
+        <h3>Domaine Villet</h3>
+        <p class="place">Arbois · since 1900 · zero-zero</p>
+        <p class="lead">Three generations, organic since 1988 — pioneer territory.</p>
+        <div class="note">In your list this estate appeared twice — as "Domaine Gillet" (typo) and "Domaine Villet Gerrard". Same producer; merged into one profile.</div>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Gérard Villet</strong> and his wife <strong>Christine Villet</strong>. Their son <strong>Natanaël Villet</strong> is now leading the domaine.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val"><strong>3.5 ha</strong>, in agrobiological certification.</span></li>
+          <li><span class="lbl">Cépages</span><span class="val">All five traditional Jura grapes — Chardonnay, Savagnin, Poulsard, Pinot Noir, Trousseau.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Arbois AOC</strong>. Certified <strong>organic since 1988</strong> — one of the earliest organic conversions in Arbois (~1% organic vineyard at the time; now ~25%).</span></li>
+          <li><span class="lbl">Style</span><span class="val"><strong>Zero-zero / S0</strong> natural wines: no added sulphur at any stage, native yeasts only. Gérard's reasoning on native yeasts: cultured yeasts standardise flavour and obscure terroir.</span></li>
+          <li><span class="lbl">À demander</span><span class="val"><em>In-Fusion Savagnin</em> and other long-élevage Savagnin bottlings.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://www.domaine-villet.fr/">domaine-villet.fr</a> · <a href="https://www.jura-vins.com/details-domaine-villet-gerard-ARBOIS,257.htm">jura-vins.com</a> · <a href="https://lenezdanslevert.com/project/domaine-villet/">Le Nez dans le Vert</a> · <a href="https://chambersstwines.com/blogs/articles/new-arrivals-from-domaine-villet-in-arbois">Chambers Street Wines</a> · <a href="https://morenaturalwine.com/collections/domaine-villet">More Natural Wine</a> · <a href="https://morenaturalwine.com/products/domaine-villet-in-fusion-2021">In-Fusion Savagnin</a>
+        </div>
+      </article>
+
+      <!-- ================ VI — PHILIPPE CHATILLON ================ -->
+      <article class="producer" id="chatillon">
+        <span class="num" aria-hidden="true">VI</span>
+        <h3>Philippe Chatillon</h3>
+        <p class="place">Poligny · Arbois · Passenans · Château-Chalon</p>
+        <p class="lead">Biodynamic + "bio-harmonie" — a cellar where the wines are aged with sound vibrations.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Philippe Chatillon</strong> — estate manager at <strong>Domaine de la Pinte</strong> (Arbois) for 18 years before launching his own domaine in <strong>January 2013</strong>. His son <strong>Anatole Chatillon</strong> joined in <strong>2019</strong>.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val"><strong>1.95 ha in Arbois</strong> + <strong>1 ha in Passenans / Monay</strong> (Côtes du Jura) + <strong>0.20 ha in Château-Chalon</strong> — about <strong>3.15 ha</strong> total.</span></li>
+          <li><span class="lbl">Cépages</span><span class="val">All five traditional Jura varieties; produces wines across multiple AOCs.</span></li>
+          <li><span class="lbl">Classement</span><span class="val">Arbois · Côtes du Jura · Crémant du Jura · Château-Chalon. Certified <strong>Bio Ecocert</strong>; labelled <strong>Vin Nature</strong>; biodynamic.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Manual harvest into small boxes (oxidation control); no herbicides or synthetic chemicals; no added sulphur. Distinctive: <strong>"bio-harmonie"</strong> — using <strong>sound vibrations</strong> in the cellar to balance wines during élevage. Worth asking him to demonstrate.</span></li>
+          <li><span class="lbl">À demander</span><span class="val"><em>Les Nouvelles</em> (Arbois), <em>Amphore Blanc</em> (Arbois).</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://vins-philippechatillon.com/">vins-philippechatillon.com</a> · <a href="https://vins-philippechatillon.com/nos-appellations-vins-domaine-philippe-chatillon-39-jura.php">Appellations</a> · <a href="https://www.idealwine.net/philippe-chatillon-de-grands-vins-jurassiens-biodynamiques-et-naturels-en-toute-discretion/">iDealwine portrait</a> · <a href="https://vinsnaturels.fr/003_viticulteurs/Jura-Domaine-Chatillon-Philippe-Chatillon-519.html">vinsnaturels.fr</a> · <a href="https://morenaturalwine.com/products/philippe-chatillon-arbois-amphore-blanc-2022">More Natural Wine — Amphore Blanc</a>
+        </div>
+      </article>
+
+      <!-- ================ VII — FUMEY-CHATELAIN ================ -->
+      <article class="producer" id="fumey">
+        <span class="num" aria-hidden="true">VII</span>
+        <h3>Fumey-Chatelain</h3>
+        <p class="place">Montigny-lès-Arsures · Arbois</p>
+        <p class="lead">Family estate at the high-density heart of Arbois; new-generation winemaker with global CV.</p>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val">Founded <strong>1986</strong> by <strong>Adeline Fumey</strong> &amp; <strong>Raphaël Chatelain</strong>. Current winemaker <strong>Marin Fumey</strong> — a cousin of <strong>Stéphane Tissot</strong>.</span></li>
+          <li><span class="lbl">Lieu</span><span class="val"><strong>Montigny-lès-Arsures</strong> — the village just north of Arbois; one of the highest-density Jura wine villages and a Trousseau heartland. Plus parcels in neighbouring villages.</span></li>
+          <li><span class="lbl">Vignoble</span><span class="val"><strong>17 ha</strong> total.</span></li>
+          <li><span class="lbl">Cépages</span><span class="val">All five traditional Jura varieties.</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Arbois AOC</strong>, including <strong>Vin Jaune</strong> and <strong>Crémant du Jura</strong>. Certified <strong>organic (Ecocert)</strong>.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Native-yeast vinification, no additives, almost all cuvées unfined and unfiltered. Marin's CV is unusual: studied in <strong>Davaye (Burgundy)</strong>, then worked at <strong>Spinifex (Australia)</strong>, <strong>Burn Cottage (NZ)</strong>, and <strong>Crystallum (South Africa)</strong>.</span></li>
+          <li><span class="lbl">À demander</span><span class="val"><em>Sauvagny</em> (Chardonnay), and the Vin Jaune.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://veritaswine.com/producer/fumey-chatelain/">Veritas Wines</a> · <a href="https://www.sagerandwine.com/fumeychatelain">Sager and Wine</a> · <a href="https://www.vinifywineco.com.au/producers/fumey-chatelain">Vinify Wine Co.</a> · <a href="https://www.erwineshop.com/producer-portraits/domaine-fumey-chatelain-jura-france">E &amp; R Wine Shop</a> · <a href="https://www.tedwardwines.com/products/chardonnay-sauvagny-arbois-2022">T. Edward — Sauvagny</a> · <a href="https://chabrolwines.com/?product=fumey-chatelain-arbois-vin-jaune-2014">Chabrol — Vin Jaune</a>
+        </div>
+      </article>
+
+      <!-- ================ VIII — CASA ANTOLIÀ / LES VALSEUSES ================ -->
+      <article class="producer" id="antolia">
+        <span class="num" aria-hidden="true">VIII</span>
+        <h3>Casa Antolià · Les Valseuses</h3>
+        <p class="place">Les Planches-près-Arbois · micro-négociant</p>
+        <p class="lead">A guesthouse with a bicentennial cellar — Antoine and Julia's experimental négociant project.</p>
+        <div class="note">Set expectations: this is <strong>a négociant + cellar in a guesthouse</strong>, not a single-domaine estate with its own vineyards (yet).</div>
+        <ul class="fields">
+          <li><span class="lbl">Personnes</span><span class="val"><strong>Antoine Le Court-Chedevergne</strong> (Angers, France) and <strong>Julia Naar</strong> (Rio, Brazil). They met while Antoine was making wine in Brazil.</span></li>
+          <li><span class="lbl">Lieu</span><span class="val"><strong>Les Planches-près-Arbois</strong> — Casa Antolià, a 1765 vigneron's house they renovated, also a guesthouse. Wine is made in the bicentennial cellar beneath the house.</span></li>
+          <li><span class="lbl">Sourcing</span><span class="val">A <strong>micro-négociant</strong>: they buy organic / biodynamic / in-conversion fruit from friends across <strong>multiple French regions</strong>, harvest it themselves, and vinify in Les Planches. They are <strong>planting their own vines nearby</strong>. Antoine made his <strong>first vintage of Les Valseuses in the cellar of Alice Bouvot</strong> (Domaine de l'Octavin, Arbois) — strong stylistic lineage worth probing.</span></li>
+          <li><span class="lbl">Cépages</span><span class="val">Variable by vintage and source. Cuvées include <em>Cargo Culte</em> (white) and <em>Cadê Meu Carnaval?</em> (a Brazilian reference).</span></li>
+          <li><span class="lbl">Classement</span><span class="val"><strong>Vin de France</strong> (négociant fruit from outside Jura cannot use AOCs). Sources are organic / biodynamic / in-conversion. Wines are natural in style.</span></li>
+          <li><span class="lbl">Style</span><span class="val">Antoine also has a background in <strong>spontaneous-ferment beer</strong> (Australia, California, Brazil). Expect pet-nats, low-intervention reds, experimental bottlings. The Brazilian dimension and the Alice Bouvot lineage are the two distinctive things to ask about.</span></li>
+        </ul>
+        <div class="src">
+          <span class="label">Sources</span>
+          <a href="https://www.casaantolia.com">casaantolia.com</a> · <a href="https://www.beattieandroberts.com/producers/les-valseuses">Beattie &amp; Roberts</a> · <a href="https://www.beattieandroberts.com/home/introducing-les-valseuses">Introducing Les Valseuses</a> · <a href="https://www.raisin.digital/en/artisans/natural-winemakers/antoine-julia-le-court-chedevergne-les-valseuses-13130/">Raisin</a> · <a href="https://www.more-than-wine.com/en/vigneron/62-les-valseuses-antoine-lecourt-jura">More Than Wine</a> · <a href="https://notdrinkingpoison.substack.com/p/bem-vindo-casa-anatolia-and-les-valseuses">notdrinkingpoison Substack</a> · <a href="https://tomorrowswine.com/products/les-valseuses-cargo-culte-white-2022">Tomorrows Wine — Cargo Culte</a> · <a href="https://primalwine.com/products/les-valseuses-cade-meu-carnaval-natural-wine">Primal Wine — Cadê Meu Carnaval</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- =========================================================
+       QUESTIONS
+       ========================================================= -->
+  <section id="questions" aria-labelledby="qs-h">
+    <h2 id="qs-h">III. À demander aux vignerons</h2>
+    <p>Conversation hooks built only on facts I could verify above.</p>
+    <ul class="qs">
+      <li><span class="who">Les Dolomies — Céline &amp; Steve</span><q>You named the estate after Passenans' dolomitic limestone — how much of the wines' salinity do you put down to soil vs. winemaking?</q></li>
+      <li><span class="who">Château de Verreux — Alain Greset / chef de cave</span><q>You launched the estate in 2022 on Joseph Girard's historic site. How does the heritage of the first AOC shape your stylistic choices today? Where's the Demeter certification and the organic conversion now?</q></li>
+      <li><span class="who">Lulu Vigneron — Ludwig</span><q>You started in Bavaria via architecture in Paris. Where did your Jura sensibility come from — Arlay, who?</q></li>
+      <li><span class="who">Antoine Robles</span><q>On the Pinot Noir, why the 50/50 split between carbonic and infused? How many hectares now, and how do you split between AOC and Vin de France?</q></li>
+      <li><span class="who">Domaine Villet — Gérard / Natanaël</span><q>You converted to organic in 1988 — what convinced you in an era when ~1% of Arbois was organic? How do you manage zero-zero in oxidative styles?</q></li>
+      <li><span class="who">Philippe Chatillon</span><q>Walk me through the bio-harmonie practice in the cellar — what's the protocol with the sound, and what changes do you observe? How did 18 years at Domaine de la Pinte shape your approach when you went solo?</q></li>
+      <li><span class="who">Fumey-Chatelain — Marin</span><q>Spinifex, Burn Cottage, Crystallum — what did you bring back to Montigny-lès-Arsures from those cellars?</q></li>
+      <li><span class="who">Les Valseuses — Antoine &amp; Julia</span><q>You started in Alice Bouvot's cellar — what is the lineage from l'Octavin in your wines? Where are you planting your own vines near Casa Antolià, and what grapes?</q></li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- =========================================================
+       UNVERIFIED
+       ========================================================= -->
+  <section id="unverified" aria-labelledby="unv-h">
+    <h2 id="unv-h">IV. À vérifier sur place</h2>
+    <p>Items I could not source from a primary reference. If anything turns out to be wrong on the day, please flag it back and I'll update.</p>
+    <div class="unv">
+      <ul>
+        <li><strong>Château de Verreux</strong> — name of head winemaker / chef de cave; specific lieux-dits / soils.</li>
+        <li><strong>Antoine Robles</strong> — total hectarage; full grape mix and plot soils; certification status (organic? biodynamic?).</li>
+        <li><strong>Lulu Vigneron</strong> — current total hectarage (the 2.5 ha figure is the original Arlay parcel only).</li>
+        <li><strong>Les Valseuses</strong> — exact location of the new vineyard plantings near Casa Antolià, and which grapes.</li>
+        <li><strong>Historic minor varieties</strong> — whether anyone on this trip has experimental plantings of Béclan, Enfariné, etc.</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- =========================================================
+       SOURCES INDEX
+       ========================================================= -->
+  <section id="sources" aria-labelledby="src-h">
+    <h2 id="src-h">V. Master sources index</h2>
+    <dl class="src-index">
+      <dt>Region &amp; general references</dt>
+      <dd><a href="https://www.jura-vins.com/">Comité Interprofessionnel des Vins du Jura (jura-vins.com)</a> — official region body, producer registry.</dd>
+      <dd><a href="https://en.wikipedia.org/wiki/Jura_wine">Wikipedia: Jura wine</a> — overview, cross-checked.</dd>
+      <dd><a href="https://www.decanter.com/wine/wine-regions/jura/">Decanter: Jura wine region</a></dd>
+      <dd><a href="https://www.domainepierrerichard.com/en/jura-wines/the-soil">Domaine Pierre Richard: The Soil</a> · <a href="https://www.domainepierrerichard.com/en/jura-wines/the-plant-varieties">Plant varieties</a></dd>
+
+      <dt>Les Dolomies</dt>
+      <dd><a href="https://www.les-dolomies.com/">official site</a> · <a href="https://www.vinetrail.co.uk/growers/les-dolomies">Vine Trail</a> · <a href="https://www.selectionmassale.com/celine-et-steve-gormally.html">Sélection Massale</a> · <a href="https://www.littlewine.io/winemaker-magazine/les-dolomies">LittleWine</a> · <a href="https://www.winenatur.com/les-dolomies">Wine Natur</a></dd>
+
+      <dt>Château de Verreux</dt>
+      <dd><a href="https://chateaudeverreux.com/en/">official</a> · <a href="https://chateaudeverreux.com/en/our-domain/">Our Domain</a> · <a href="https://chateaudeverreux.com/en/the-wines/">The Wines</a> · <a href="https://chateaudeverreux.com/en/vins/symbiose-en/">Symbiose</a> · <a href="https://www.societe.com/societe/chateau-de-verreux-908507429.html">societe.com</a> · <a href="https://www.fondation-patrimoine.org/les-projets/chateau-verreux-a-arbois/100680">Fondation du Patrimoine</a> · <a href="https://www.hachette-vins.com/guide-vins/producteurs/24180/ch-de-verreux/">Guide Hachette</a></dd>
+
+      <dt>Lulu Vigneron</dt>
+      <dd><a href="https://www.lofiwines.com/producers/lulu-vigneron">Lo-Fi Wines</a> · <a href="https://studiowino.ch/pages/producer/lulu-vigneron-ludwig-bindernagel">Studio Wino</a> · <a href="https://www.shiverick.com/lulu">Shiverick</a> · <a href="https://en.montagnes-du-jura.fr/wine-tasting-in-the-cellars-of-jura/lulu-vigneron">Montagnes du Jura</a> · <a href="https://sf.flatiron-wines.com/products/lulu-vigneron-cotes-du-jura-bb1-2020-750ml">Flatiron SF</a></dd>
+
+      <dt>Antoine Robles</dt>
+      <dd><a href="https://cuvee3000.com/en/winery/671">Cuvée 3000 — winery</a> · <a href="https://cuvee3000.com/en/wine/4502">Cuvée 3000 — Pinot Noir</a> · <a href="https://www.winerl.com/en/home/41986-ClosdesVallieresTrousseauDomaineAntoineRobles2024">Wine RL — Trousseau</a> · <a href="https://www.cellartracker.com/wine.asp?iWine=5535316">CellarTracker — Chardonnay</a> · <a href="https://www.raisin.digital/en/explore/france/jura/natural-winemakers/">Raisin</a></dd>
+
+      <dt>Domaine Villet</dt>
+      <dd><a href="https://www.domaine-villet.fr/">official</a> · <a href="https://www.jura-vins.com/details-domaine-villet-gerard-ARBOIS,257.htm">jura-vins.com</a> · <a href="https://lenezdanslevert.com/project/domaine-villet/">Le Nez dans le Vert</a> · <a href="https://chambersstwines.com/blogs/articles/new-arrivals-from-domaine-villet-in-arbois">Chambers Street Wines</a> · <a href="https://morenaturalwine.com/collections/domaine-villet">More Natural Wine</a> · <a href="https://morenaturalwine.com/products/domaine-villet-in-fusion-2021">In-Fusion Savagnin 2021</a></dd>
+
+      <dt>Philippe Chatillon</dt>
+      <dd><a href="https://vins-philippechatillon.com/">official</a> · <a href="https://vins-philippechatillon.com/nos-appellations-vins-domaine-philippe-chatillon-39-jura.php">Appellations</a> · <a href="https://www.idealwine.net/philippe-chatillon-de-grands-vins-jurassiens-biodynamiques-et-naturels-en-toute-discretion/">iDealwine portrait</a> · <a href="https://vinsnaturels.fr/003_viticulteurs/Jura-Domaine-Chatillon-Philippe-Chatillon-519.html">vinsnaturels.fr</a> · <a href="https://morenaturalwine.com/products/philippe-chatillon-arbois-amphore-blanc-2022">Amphore Blanc 2022</a></dd>
+
+      <dt>Fumey-Chatelain</dt>
+      <dd><a href="https://veritaswine.com/producer/fumey-chatelain/">Veritas Wines</a> · <a href="https://www.sagerandwine.com/fumeychatelain">Sager and Wine</a> · <a href="https://www.vinifywineco.com.au/producers/fumey-chatelain">Vinify Wine Co.</a> · <a href="https://www.erwineshop.com/producer-portraits/domaine-fumey-chatelain-jura-france">E &amp; R interview</a> · <a href="https://www.tedwardwines.com/products/chardonnay-sauvagny-arbois-2022">Sauvagny</a> · <a href="https://chabrolwines.com/?product=fumey-chatelain-arbois-vin-jaune-2014">Vin Jaune</a></dd>
+
+      <dt>Casa Antolià / Les Valseuses</dt>
+      <dd><a href="https://www.casaantolia.com">Casa Antolià</a> · <a href="https://www.beattieandroberts.com/producers/les-valseuses">Beattie &amp; Roberts profile</a> · <a href="https://www.beattieandroberts.com/home/introducing-les-valseuses">Beattie &amp; Roberts intro</a> · <a href="https://www.raisin.digital/en/artisans/natural-winemakers/antoine-julia-le-court-chedevergne-les-valseuses-13130/">Raisin</a> · <a href="https://www.more-than-wine.com/en/vigneron/62-les-valseuses-antoine-lecourt-jura">More Than Wine</a> · <a href="https://notdrinkingpoison.substack.com/p/bem-vindo-casa-anatolia-and-les-valseuses">notdrinkingpoison</a> · <a href="https://tomorrowswine.com/products/les-valseuses-cargo-culte-white-2022">Cargo Culte</a> · <a href="https://primalwine.com/products/les-valseuses-cade-meu-carnaval-natural-wine">Cadê Meu Carnaval</a></dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p>Carnet de voyage · Arbois &amp; le Jura · 7 mai 2026</p>
+    <p>Built from sourced field notes. <a href="#top">Retour en haut ↑</a></p>
+  </footer>
+
+</main>
+
+<!-- =========================================================
+     FIXED PRODUCER STRIP
+     ========================================================= -->
+<nav class="strip" aria-label="Quick jump to producer">
+  <div class="strip-inner" id="strip">
+    <a href="#dolomies"><span class="r">I</span> Dolomies</a>
+    <a href="#verreux"><span class="r">II</span> Verreux</a>
+    <a href="#lulu"><span class="r">III</span> Lulu</a>
+    <a href="#robles"><span class="r">IV</span> Robles</a>
+    <a href="#villet"><span class="r">V</span> Villet</a>
+    <a href="#chatillon"><span class="r">VI</span> Chatillon</a>
+    <a href="#fumey"><span class="r">VII</span> Fumey</a>
+    <a href="#antolia"><span class="r">VIII</span> Antolià</a>
+  </div>
+</nav>
+
+<script>
+  // active producer detection + scroll into view in strip
+  (function(){
+    const ids = ['dolomies','verreux','lulu','robles','villet','chatillon','fumey','antolia'];
+    const links = {};
+    ids.forEach(id => {
+      const a = document.querySelector('.strip a[href="#'+id+'"]');
+      if (a) links[id] = a;
+    });
+    const setActive = id => {
+      Object.values(links).forEach(a => a.classList.remove('active'));
+      if (links[id]){
+        links[id].classList.add('active');
+        // bring active chip into view in the horizontal strip
+        const strip = document.getElementById('strip');
+        const a = links[id];
+        const r = a.getBoundingClientRect();
+        const sr = strip.getBoundingClientRect();
+        if (r.left < sr.left + 24 || r.right > sr.right - 24){
+          strip.scrollTo({left: a.offsetLeft - 24, behavior: 'smooth'});
+        }
+      }
+    };
+    if ('IntersectionObserver' in window){
+      const io = new IntersectionObserver((entries) => {
+        // pick the entry closest to top that is visible
+        const visible = entries
+          .filter(e => e.isIntersecting)
+          .sort((a,b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length) setActive(visible[0].target.id);
+      }, { rootMargin: '-30% 0px -55% 0px', threshold: 0 });
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    }
+  })();
+</script>
+
+</body>
+</html>
